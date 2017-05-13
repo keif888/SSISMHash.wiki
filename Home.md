@@ -1,9 +1,9 @@
 # Description:
 SSIS Multiple Hash makes it possible to generate many Hash values from each input row. Hash's supported include MD5 and SHA1.
 
-# [Download](https://ssismhash.codeplex.com/releases/):
-The Default Download is for 64 bit machines, and detects SQL Server 2005 through SQL Server 2016.
-The 32 bit download is also shown, but is not the default.
+# [Download](https://github.com/keif888/SSISMHash/releases):
+The 64 bit download is for 64 bit machines, and detects SQL Server 2005 through SQL Server 2016.
+The 32 bit download is for 32 bit machines, and detects SQL Server 2005 through SQL Server 2016.
 **You will need to re-install if you add a new version of SQL Server to your machine.**
 
 **Upgrading SQL Versions**
