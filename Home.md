@@ -1,11 +1,24 @@
 # Description:
-SSIS Multiple Hash makes it possible to generate many Hash values from each input row. Hash's supported include MD5 and SHA1.
+SSIS Multiple Hash makes it possible to generate many Hash values from each input row. Hash's supported are:
+* MD5
+* Rip MD160
+* SHA1
+* SHA256
+* SHA384
+* SHA512
+* CRC32
+* CRC32C
+* FNV1a32
+* FNV1a64
+* MumurHash3a __new__
+* xxHash __new__
 
 # [Download](https://github.com/keif888/SSISMHash/releases):
-The 64 bit download is for 64 bit machines, and detects SQL Server 2005 through SQL Server 2016.  
-The 32 bit download is for 32 bit machines, and detects SQL Server 2005 through SQL Server 2016.  
+The 64 bit download is for 64 bit machines, and detects SQL Server 2008 through SQL Server 2016.  
+The 32 bit download is for 32 bit machines, and detects SQL Server 2008 through SQL Server 2016.  
 **You will need to re-install if you add a new version of SQL Server to your machine.**
 
+The last release that support SQL 2005 is V1.6.7.4
 
 Main Project Site: <https://github.com/keif888/SSISMHash>
 
@@ -17,9 +30,9 @@ Programming: [Programmatically Creating a Multiple Hash component in a Data Flow
 
 # Release Notes
 
-This component has now been updated to version 1.6.6.  
-This is an update to include SQL 2016 and Visual Studio 2015 support.  
-There are no other changes to the component.
+The component has been updated to V1.7.0.0.
+This release includes support for two new hash algorithms, and two new output types.
+
 
 ## Known Issues
 ### Upgrading SQL Versions
@@ -44,6 +57,14 @@ C:\Program Files (x86)\Microsoft SQL Server\nnn\DTS
 The symptom of this is that Multiple Hash will not show up in SSDT's.
 
 ## Older Release Notes
+
+This component has now been updated to version 1.6.7.4  
+This is an update to include support for SSDT's version 17+.
+There are no other changes to the component.
+
+This component has now been updated to version 1.6.6.  
+This is an update to include SQL 2016 and Visual Studio 2015 support.  
+There are no other changes to the component.
 
 This component has now been updated to version 1.6.3.  
 This is an update to correct SQL 2014's install using the SQL 2012 DLL.  
