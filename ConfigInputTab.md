@@ -6,6 +6,8 @@ This tab allows you to select which columns you want to be available to generate
 
 Usage is as simple as ticking which columns you wish to use.
 
+New in V1.7.0.0 is the tick box that will select or deselect all the columns.
+
 New in 1.4.1 is the ability to highlight a number of rows in the list, and select/deselect them as a group. Just ensure that you have the shift key pressed when you click in the checkbox at the bottom of your group selection.
 You can also sort this list (before selecting your rows), by clicking on the header row.
 
