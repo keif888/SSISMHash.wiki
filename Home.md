@@ -30,9 +30,10 @@ Programming: [Programmatically Creating a Multiple Hash component in a Data Flow
 
 # Release Notes
 
-The component has been updated to V1.7.0.0.
-This release includes support for two new hash algorithms, and two new output types.
-
+This component has now been updated to version 1.7.4  
+This release addresses an issue with the installer.  
+#16 Installation location of Multiple Hash is incorrect  
+There are no product changes, just installer changes.  
 
 ## Known Issues
 ### Upgrading SQL Versions
@@ -49,17 +50,39 @@ To generate the same hash, ensure the Milliseconds option is turned OFF.
 The upgrade of the package will NOT tick the Milliseconds option.  
 This should ONLY be done to maintain compatibility with hash versions prior to 1.6.
 
-### Known Installer Issue
-
-If you have relocated the installation location from C: to another drive, AND one or more of the following folders exist, then you MUST use a CUSTOM install, and change the installation locations to your relocated install.  
-C:\Program Files\Microsoft SQL Server\nnn\DTS  
-C:\Program Files (x86)\Microsoft SQL Server\nnn\DTS  
-The symptom of this is that Multiple Hash will not show up in SSDT's.
 
 ## Older Release Notes
 
+This component has now been updated to version 1.7.3  
+This release addresses two issues with the installer.  
+#13 - Failed to detect x64 SSIS on Azure-SSIS Integration Runtime  
+#9 - Failed to detect SQL 2017 on clean install of Windows and SSDT 15.7  
+There are no product changes, just installer changes.  
+
+This component has now been updated to version 1.7.2  
+This release adds SQL Server 2017 support.  
+If you have a previous release of 1.7 installed, then you should apply this update IF you are using SQL 2017 or SSDT 17.2 (for VS2015) or greater, or are using VS2017.  
+This release has been tested on Windows 10, VS2015 SSDT 17.2 (SQL 2012, 2014, 2016 and 2017), Windows 2012 R2 (SQL 2014 and SQL 2016).  
+This release is believed to address issues #6 and #7, which I believe are related to the default of SQL 2017 in SSDT 17.2.  
+
+This component has now been updated to version 1.7.1  
+This is an Installer only update fix.  
+There are no changes to the DLL's within the package. If 1.7.0.0 is working for you, you do not need this update.  
+This update addresses issue #5 Installer succeeds but no file in PipelineComponents folder  
+
+This component has now been updated to version 1.7.0  
+This is a functionality release.  
+It introduces two new hash algorithms.  
+Murmur3a  
+xxHash  
+It introduces two new output column types.  
+Base 64 String  
+Hex String  
+The above changes increment the version number to 7 within the SSIS package file. As such packages created in 1.7 will not execute with component version 1.6.  
+It adds a select all tick box to the user interface, to make it much easier to select all the columns.
+
 This component has now been updated to version 1.6.7.4  
-This is an update to include support for SSDT's version 17+.
+This is an update to include support for SSDT's version 17+.  
 There are no other changes to the component.
 
 This component has now been updated to version 1.6.6.  
