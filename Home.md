@@ -14,11 +14,12 @@ SSIS Multiple Hash makes it possible to generate many Hash values from each inpu
 * xxHash __new__
 
 # [Download](https://github.com/keif888/SSISMHash/releases):
-The 64 bit download is for 64 bit machines, and detects SQL Server 2008 through SQL Server 2016.  
-The 32 bit download is for 32 bit machines, and detects SQL Server 2008 through SQL Server 2016.  
+The 64 bit download is for 64 bit machines, and detects SQL Server 2017 through SQL Server 2025.  
+The 32 bit download is for 32 bit machines, and detects SQL Server 2017 through SQL Server 2025.  
 **You will need to re-install if you add a new version of SQL Server to your machine.**
 
-The last release that support SQL 2005 is V1.6.7.4
+The last release that supports SQL 2005 is V1.6.7.4
+The last release that supports SQL 2008 through 2016 is V1.7.6.0
 
 Main Project Site: <https://github.com/keif888/SSISMHash>
 
@@ -30,10 +31,9 @@ Programming: [Programmatically Creating a Multiple Hash component in a Data Flow
 
 # Release Notes
 
-This component has now been updated to version 1.7.4  
-This release addresses an issue with the installer.  
-#16 Installation location of Multiple Hash is incorrect  
-There are no product changes, just installer changes.  
+This component has now been updated to version 1.7.7  
+This release adds support for SQL Server 2025 and removes support for versions prior to SQL Server 2017.  
+There are no component changes, just installer changes.  
 
 ## Known Issues
 ### Upgrading SQL Versions
@@ -52,6 +52,11 @@ This should ONLY be done to maintain compatibility with hash versions prior to 1
 
 
 ## Older Release Notes
+
+This component has now been updated to version 1.7.4  
+This release addresses an issue with the installer.  
+#16 Installation location of Multiple Hash is incorrect  
+There are no product changes, just installer changes.  
 
 This component has now been updated to version 1.7.3  
 This release addresses two issues with the installer.  
