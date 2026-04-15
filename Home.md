@@ -18,13 +18,13 @@ The 64 bit download is for 64 bit machines, and detects SQL Server 2017 through 
 The 32 bit download is for 32 bit machines, and detects SQL Server 2017 through SQL Server 2025.  
 **You will need to re-install if you add a new version of SQL Server to your machine.**
 
-The last release that supports SQL 2005 is V1.6.7.4
-The last release that supports SQL 2008 through 2016 is V1.7.6.0
+The last release that supports SQL 2005 is V1.6.7.4  
+The last release that supports SQL 2008 through 2016 is V1.7.6.0  
 
-Main Project Site: <https://github.com/keif888/SSISMHash>
+Main Project Site: <https://github.com/keif888/SSISMHash>  
 
-Source Download: [master](https://github.com/keif888/SSISMHash/archive/master.zip)
-Binary Download: [Releases](https://github.com/keif888/SSISMHash/releases)
+Source Download: [master](https://github.com/keif888/SSISMHash/archive/master.zip)  
+Binary Download: [Releases](https://github.com/keif888/SSISMHash/releases)  
 
 Instructions: [SSIS Multiple Hash Component Wiki](Documentation)  
 Programming: [Programmatically Creating a Multiple Hash component in a Data Flow](Programmatically-Creating-a-Multiple-Hash-component-in-a-Data-Flow)
